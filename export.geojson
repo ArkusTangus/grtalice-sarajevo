@@ -1,0 +1,2322 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-19T12:46:28Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/6958245",
+      "properties": {
+        "@id": "relation/6958245",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "2",
+        "addr:postcode": "71000",
+        "addr:street": "Bulevar Meše Selimovića",
+        "alt_name": "Dom zdravlja Kumrovec",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "3",
+        "contact:phone": "+387 33 704800",
+        "contact:website": "http://www.judzks.ba/Domovizdravlja/NoviGrad.aspx",
+        "healthcare": "clinic",
+        "name": "Dom zdravlja Novi Grad",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3644618,
+          43.8493624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/7263218",
+      "properties": {
+        "@id": "relation/7263218",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "11",
+        "addr:postcode": "71000",
+        "addr:street": "Vrazova",
+        "alt_name": "Dom zdravlja Vrazova",
+        "amenity": "clinic",
+        "building": "hospital",
+        "building:levels": "4",
+        "contact:phone": "+387 33 292500",
+        "contact:website": "http://www.judzks.ba/Domovizdravlja/Centar.aspx",
+        "healthcare": "clinic",
+        "name": "Dom zdravlja Centar",
+        "roof:shape": "flat",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4111659,
+          43.856869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/19799986",
+      "properties": {
+        "@id": "relation/19799986",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "90",
+        "addr:postcode": "71000",
+        "addr:street": "Bardakčije",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "pulmonology;tuberculosis",
+        "name": "Klinika za plućne bolesti i tubulozu \"Podhrastovi\"",
+        "name:bs": "Klinika za plućne bolesti i tubulozu \"Podhrastovi\"",
+        "name:hr": "Klinika za plućne bolesti i tubulozu \"Podhrastovi\"",
+        "name:sr": "Клиника за плућне болести и туберкулозу \"Подхрастови\"",
+        "name:sr-Latn": "Klinika za plućne bolesti i tubulozu \"Podhrastovi\"",
+        "note": "Centralna klinika za plućne bolesti. Dio Kliničkog centra Univerziteta u Sarajevu (KCUS).",
+        "short_name": "Podhrastovi",
+        "source": "kcus.ba;<Source_Description>",
+        "type": "site",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4246331,
+          43.8712867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/32228750",
+      "properties": {
+        "@id": "way/32228750",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "bb",
+        "addr:postcode": "71000",
+        "addr:street": "Patriotske lige",
+        "alt_name": "Porodilište Jezero",
+        "amenity": "hospital",
+        "building:levels": "4",
+        "contact:phone": "+387 33 250 250",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "gynaecology;obstetrics;paediatrics",
+        "layer": "1",
+        "name": "Klinika Jezero",
+        "name:bs": "Klinika Jezero",
+        "name:en": "Jezero Clinic (Maternity and Pediatrics)",
+        "name:hr": "Klinika Jezero",
+        "name:sr": "Клиника Језеро",
+        "note": "Houses both the Gynaecology/Obstetrics Clinic (GAK) and the Pediatric Clinic. Part of KCUS.",
+        "official_name": "Ginekološko-akušerska klinika i Pedijatrijska klinika",
+        "opening_hours": "24/7",
+        "operator": "Klinički centar Univerziteta u Sarajevu",
+        "operator:short": "KCUS",
+        "operator:type": "university",
+        "short_name": "Jezero",
+        "source": "kcus.ba;<Source_Description>",
+        "website": "https://www.kcus.ba/",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4091629,
+          43.8769377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/44780021",
+      "properties": {
+        "@id": "way/44780021",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "90",
+        "addr:postcode": "71000",
+        "addr:street": "Bardakčije",
+        "amenity": "hospital",
+        "building": "hospital",
+        "contact:phone": "+387 33 297 000",
+        "healthcare": "hospital",
+        "healthcare:speciality": "pulmonology;tuberculosis",
+        "name": "Klinika za plućne bolesti i tuberkulozu \"Podhrastovi\"",
+        "name:bs": "Klinika za plućne bolesti i tuberkulozu \"Podhrastovi\"",
+        "name:hr": "Klinika za plućne bolesti i tuberkulozu \"Podhrastovi\"",
+        "name:sr": "Клиника за плућне болести и туберкулозу \"Подхрастови\"",
+        "name:sr-Latn": "Klinika za plućne bolesti i tuberkulozu \"Podhrastovi\"",
+        "note": "Centralna klinika za plućne bolesti. Dio Kliničkog centra Univerziteta u Sarajevu (KCUS).",
+        "operator": "Klinički centar Univerziteta u Sarajevu",
+        "operator:short": "KCUS",
+        "operator:type": "university",
+        "short_name": "Podhrastovi",
+        "source": "kcus.ba;<Source_Description>",
+        "website": "https://www.kcus.ba/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4247562,
+          43.8712038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/45902268",
+      "properties": {
+        "@id": "way/45902268",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "12",
+        "addr:postcode": "71000",
+        "addr:street": "Kranjčevićeva",
+        "alt_name": "Vojna bolnica",
+        "amenity": "hospital",
+        "contact:email": "info@obs.ba",
+        "contact:fax": "+387 33 285370",
+        "contact:phone": "+387 33 285100",
+        "contact:website": "https://www.obs.ba",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Opća bolnica Prim. dr. Abdulah Nakaš",
+        "opening_hours": "24/7",
+        "wikidata": "Q125883558",
+        "wikimedia_commons": "Category:General Hospital \"Prim. dr Abdulah Nakaš\"",
+        "wikipedia": "bs:Opća bolnica \"Prim. dr. Abdulah Nakaš\"",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4074454,
+          43.8585619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/48375403",
+      "properties": {
+        "@id": "way/48375403",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "14",
+        "addr:street": "Kolodvorska",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "2",
+        "contact:email": "hitnabih@yahoo.com",
+        "contact:fax": "+387 33 655939",
+        "contact:phone": "+387 33 611111",
+        "contact:website": "http://www.hitnasa.com",
+        "emergency": "yes",
+        "healthcare": "clinic",
+        "healthcare:speciality": "emergency",
+        "name": "Zavod za hitnu medicinsku pomoć Kantona Sarajevo",
+        "name:hr": "Zavod za hitnu medicinsku pomoć Sarajevske županije",
+        "name:sr": "Завод за хитну медицинску помоћ Кантона Сарајево",
+        "opening_hours": "PH,Mo-Su 00:00-24:00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3855017,
+          43.8542943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/51015454",
+      "properties": {
+        "@id": "way/51015454",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "2",
+        "addr:postcode": "71000",
+        "addr:street": "Bihaćka",
+        "alt_name": "Dom zdravlja Omer Maslić",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "3",
+        "contact:phone": "+387 33 724700",
+        "contact:website": "http://www.judzks.ba/Domovizdravlja/NovoSarajevo.aspx",
+        "healthcare": "clinic",
+        "name": "Dom zdravlja \"Omer Maslić\"",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3773975,
+          43.8507117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/69578184",
+      "properties": {
+        "@id": "way/69578184",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "15",
+        "addr:postcode": "71000",
+        "addr:street": "Ulica Zmaja od Bosne",
+        "amenity": "police",
+        "building": "yes",
+        "building:levels": "3",
+        "check_date": "2025-08-18",
+        "email": "ps.nsarajevo@mup.ks.gov.ba",
+        "fax": "+387 33 617 394",
+        "name": "Policijska stanica Sarajevo (Novo Sarajevo)",
+        "name:hr": "Policijska postaja Sarajevo (Novo Sarajevo)",
+        "phone": "+387 33 616 723",
+        "website": "https://mup.ks.gov.ba/organizacija/treca-policijska-uprava/policijska-stanica-novo-sarajevo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3986658,
+          43.8552552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/90236342",
+      "properties": {
+        "@id": "node/90236342",
+        "amenity": "clinic",
+        "healthcare": "clinic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4143953,
+          43.8662984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/168706717",
+      "properties": {
+        "@id": "way/168706717",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "74",
+        "addr:street": "Grbavička",
+        "amenity": "clinic",
+        "contact:email": "info@poliklinikasanasa-ilidza.ba",
+        "contact:fax": "+387 33 715211",
+        "contact:phone": "+387 33 661840",
+        "contact:website": "http://www.poliklinikasanasa.ba",
+        "emergency": "no",
+        "healthcare": "clinic",
+        "name": "Poliklinika SaNaSa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3964487,
+          43.8488239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/169588641",
+      "properties": {
+        "@id": "way/169588641",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "36",
+        "addr:postcode": "71000",
+        "addr:street": "Patriotske lige",
+        "amenity": "clinic",
+        "building": "yes",
+        "contact:phone": "+387 33 251870",
+        "contact:website": "http://zdravljestudenata.ba",
+        "healthcare": "clinic",
+        "name": "Studentska poliklinika",
+        "start_date": "1949",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4123619,
+          43.8696269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/171873553",
+      "properties": {
+        "@id": "way/171873553",
+        "amenity": "police",
+        "name": "Policijska akademija FMUP",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3913114,
+          43.8457166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/190122843",
+      "properties": {
+        "@id": "way/190122843",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "1",
+        "addr:postcode": "71000",
+        "addr:street": "Alajbegovića",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "3",
+        "contact:phone": "+387 33 278600",
+        "contact:website": "http://www.judzks.ba/Domovizdravlja/StariGrad.aspx",
+        "emergency": "no",
+        "healthcare": "clinic",
+        "name": "Dom zdravlja Stari Grad",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4319155,
+          43.8576073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/190126232",
+      "properties": {
+        "@id": "way/190126232",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "16",
+        "addr:postcode": "71000",
+        "addr:street": "La Benevolencije",
+        "amenity": "police",
+        "building": "yes",
+        "check_date": "2024-09-20",
+        "email": "mup@mup.ks.gov.ba",
+        "fax": "+387 33 201 705",
+        "name": "Ministarstvo unutrašnjih poslova kantona Sarajevo",
+        "name:hr": "Ministarstvo unutarnjih poslova Sarajevske županije",
+        "phone": "+387 33 286 700",
+        "source": "ba:fgu",
+        "website": "http://mup.ks.gov.ba",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4161475,
+          43.8574907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/190196340",
+      "properties": {
+        "@id": "way/190196340",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "7",
+        "addr:postcode": "71000",
+        "addr:street": "Mehmeda Spahe",
+        "amenity": "police",
+        "building": "yes",
+        "name": "Federalna uprava policije",
+        "phone": "+387 33 28 00 20",
+        "website": "http://www.fup.gov.ba",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4189169,
+          43.8594125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/190622765",
+      "properties": {
+        "@id": "way/190622765",
+        "addr:housenumber": "67",
+        "addr:street": "Olovska",
+        "amenity": "doctors",
+        "building": "yes",
+        "healthcare": "laboratory",
+        "name": "Alea genetički centar",
+        "source": "Bing",
+        "website": "https://agc.ba/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3856986,
+          43.84542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/191212021",
+      "properties": {
+        "@id": "way/191212021",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "5",
+        "addr:postcode": "71000",
+        "addr:street": "Ulica Augusta Brauna",
+        "amenity": "police",
+        "building": "yes",
+        "building:levels": "4",
+        "email": "ps.centar@mup.ks.gov.ba",
+        "fax": "+387 33 407 237",
+        "name": "Policijska stanica Sarajevo (Centar)",
+        "phone": "+387 33 286 964",
+        "source": "ba:fgu",
+        "website": "https://mup.ks.gov.ba/organizacija/druga-policijska-uprava/policijska-stanica-centar",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4075346,
+          43.8567138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/194388789",
+      "properties": {
+        "@id": "way/194388789",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "13",
+        "addr:postcode": "71000",
+        "addr:street": "Reljevska",
+        "amenity": "police",
+        "building": "yes",
+        "email": "po.rajlovac@mup.ks.gov.ba",
+        "fax": "033 407 799",
+        "mobile": "033 407 220",
+        "name": "Policijsko odjeljenje Rajlovac",
+        "source": "Bing",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3041247,
+          43.8838647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/196779474",
+      "properties": {
+        "@id": "way/196779474",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "2",
+        "addr:postcode": "71000",
+        "addr:street": "Ulica Asima Ferhatovića",
+        "amenity": "clinic",
+        "building": "yes",
+        "email": "cersig@bih.net.ba",
+        "fax": "+387 33 440 969",
+        "healthcare": "clinic",
+        "name": "Centar za slušnu i govornu rehabilitaciju",
+        "phone": "+387 33 664 523",
+        "website": "https://cersig.edu.ba/cs/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4155054,
+          43.8720924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/201534452",
+      "properties": {
+        "@id": "way/201534452",
+        "amenity": "clinic",
+        "building": "hospital",
+        "contact:email": "maksilofacijalna@kcus.ba",
+        "contact:fax": "+387 33 298583",
+        "contact:phone": "+387 33 298610",
+        "healthcare": "clinic",
+        "healthcare:speciality": "maxillofacial_surgery",
+        "name": "Klinika za maksilofacijalnu hirurgiju",
+        "operator": "Klinički centar Univerziteta u Sarajevu",
+        "source": "ba:fgu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.413725,
+          43.8645379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/201534463",
+      "properties": {
+        "@id": "way/201534463",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "86",
+        "addr:postcode": "71000",
+        "addr:street": "Čekaluša",
+        "amenity": "clinic",
+        "building": "yes",
+        "contact:email": "ztm@ztmfbih.ba",
+        "contact:phone": "+387 33 567301",
+        "contact:website": "http://www.ztmfbih.ba",
+        "healthcare": "clinic",
+        "healthcare:speciality": "haematology",
+        "name": "Zavod za transfuzijsku medicinu FBiH",
+        "source": "ba:fgu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4145939,
+          43.8648154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/249379525",
+      "properties": {
+        "@id": "way/249379525",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "58",
+        "addr:postcode": "71000",
+        "addr:street": "Vratnik mejdan",
+        "amenity": "fire_station",
+        "building": "yes",
+        "name": "DVD \"Vratnik\"",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4408817,
+          43.8619767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/249380402",
+      "properties": {
+        "@id": "way/249380402",
+        "amenity": "fire_station",
+        "name": "Profesionalna vatrogasna brigada KS, Ispostava Baščaršija",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4307973,
+          43.859865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/375862791",
+      "properties": {
+        "@id": "way/375862791",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "25",
+        "addr:postcode": "71000",
+        "addr:street": "Bolnička",
+        "amenity": "hospital",
+        "contact:email": "info@kcus.ba",
+        "contact:fax": "+387 33 297 800",
+        "contact:phone": "+387 33 297 000",
+        "contact:website": "https://www.kcus.ba",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Klinički centar Univerziteta u Sarajevu",
+        "name:bs": "Klinički centar Univerziteta u Sarajevu",
+        "name:hr": "Klinički centar Univerziteta u Sarajevu",
+        "name:sr": "Клинички центар Универзитета у Сарајеву",
+        "name:sr-Latn": "Klinički centar Univerziteta u Sarajevu",
+        "official_name": "Javna ustanova Klinički centar Univerziteta u Sarajevu",
+        "operator": "Klinički centar Univerziteta u Sarajevu",
+        "operator:short": "KCUS",
+        "operator:type": "university",
+        "short_name": "KCUS",
+        "source": "kcus.ba;<Source_Description>",
+        "wikidata": "Q24702947",
+        "wikimedia_commons": "Category:Clinical Center of University in Sarajevo",
+        "wikipedia": "bs:Klinički centar Univerziteta u Sarajevu",
+        "wikipedia:en": "Clinical Center of the_University of Sarajevo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4159651,
+          43.8697313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/388404794",
+      "properties": {
+        "@id": "way/388404794",
+        "amenity": "police",
+        "name": "Sektor za policijsku podršku MUP KS",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4143457,
+          43.8796593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/425062058",
+      "properties": {
+        "@id": "way/425062058",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "bb",
+        "addr:postcode": "71000",
+        "addr:street": "Stjepana Tomića",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:levels": "2",
+        "contact:email": "kum@kcus.ba",
+        "contact:fax": "+387 33 297 824",
+        "contact:phone": "+387 33 297 708",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Klinika urgentne medicine",
+        "note": "Central Emergency Department (ER) for Sarajevo.",
+        "official_name": "Klinika urgentne medicine KCUS",
+        "opening_hours": "24/7",
+        "operator": "Klinički centar Univerziteta u Sarajevu",
+        "operator:short": "KCUS",
+        "operator:type": "university",
+        "short_name": "KUM",
+        "source": "kcus.ba;<Source_Description>",
+        "website": "https://www.kcus.ba/klinike/klinika-urgentne-medicine/",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4138788,
+          43.8697963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/425062061",
+      "properties": {
+        "@id": "way/425062061",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "25",
+        "addr:postcode": "71000",
+        "addr:street": "Bolnička",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:levels": "3",
+        "contact:email": "infektivna@kcus.ba",
+        "contact:phone": "+387 33 297 355",
+        "healthcare": "hospital",
+        "healthcare:speciality": "infectious_diseases",
+        "name": "Klinika za infektivne bolesti",
+        "name:bs": "Klinika za infektivne bolesti",
+        "name:en": "Infectious Diseases Clinic",
+        "name:hr": "Klinika za zarazne bolesti",
+        "name:sr": "Клиника за инфективне болести",
+        "note": "Central clinic for infectious diseases. Part of KCUS.",
+        "official_name": "Klinika za infektivne bolesti KCUS",
+        "opening_hours": "24/7",
+        "operator": "Klinički centar Univerziteta u Sarajevu",
+        "operator:short": "KCUS",
+        "operator:type": "university",
+        "source": "kcus.ba;<Source_Description>",
+        "website": "https://www.kcus.ba/klinike/klinika-za-infektivne-bolesti/",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4141464,
+          43.8705525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/551079061",
+      "properties": {
+        "@id": "way/551079061",
+        "amenity": "fire_station",
+        "building": "fire_station",
+        "name": "Profesionalna vatrogasna brigada Kantona Sarajevo, Centar",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4179808,
+          43.8553025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/554272441",
+      "properties": {
+        "@id": "way/554272441",
+        "building": "yes",
+        "emergency": "ambulance_station",
+        "name": "Podhrastovi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4238181,
+          43.8684169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/559504935",
+      "properties": {
+        "@id": "way/559504935",
+        "addr:street": "Trg međunarodnog prijateljstva",
+        "amenity": "clinic",
+        "check_date": "2026-02-25",
+        "contact:email": "prijem.psa@bosna-sunce.ba",
+        "contact:fax": "+387 33 755562",
+        "contact:phone": "+387 33 755547",
+        "name": "Poliklinika Sunce-Agram",
+        "opening_hours": "Mo-Th 07:30-16:00; Fr 07:30-15:00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3416999,
+          43.8448526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/637550199",
+      "properties": {
+        "@id": "way/637550199",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "173",
+        "addr:postcode": "71000",
+        "addr:street": "Nahorevska",
+        "amenity": "hospital",
+        "building": "yes",
+        "email": "zalcnarc@bih.net.ba",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "psychiatry",
+        "name": "JU Zavod za bolesti ovisnosti Kantona Sarajevo",
+        "name:en": "Instutute for Addiction Disorders of Canton Sarajevo",
+        "operator": "Canton Sarajevo",
+        "operator:type": "public",
+        "phone": "+387(0)33 257-750",
+        "website": "https://www.zalcnarc.net/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4160098,
+          43.888101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/667412085",
+      "properties": {
+        "@id": "way/667412085",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "10",
+        "addr:postcode": "71000",
+        "addr:street": "Logavina",
+        "amenity": "police",
+        "building": "yes",
+        "email": "ps.sgrad@mup.ks.gov.ba",
+        "fax": "+387 33 407 118",
+        "name": "Policijska stanica Sarajevo (Stari Grad)",
+        "phone": "+387 33 407 120",
+        "website": "https://mup.ks.gov.ba/organizacija/prva-policijska-uprava/policijska-stanica-stari-grad",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4283139,
+          43.8607449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/993079113",
+      "properties": {
+        "@id": "way/993079113",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Za mentalno zdravlje",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.376272,
+          43.8500681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1127872041",
+      "properties": {
+        "@id": "way/1127872041",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "ASA Bolnica",
+        "opening_hours": "Mo-Fr 08:00-20:00, Mo-Su 00:00-00:00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3638294,
+          43.8500564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1185649634",
+      "properties": {
+        "@id": "node/1185649634",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "2",
+        "addr:postcode": "71000",
+        "addr:street": "Hasana Brkića",
+        "amenity": "clinic",
+        "contact:email": "info@nalaz.org",
+        "contact:phone": "+387 33 651371",
+        "contact:website": "http://www.nalaz.org",
+        "healthcare": "clinic",
+        "healthcare:speciality": "biochemistry",
+        "name": "PZU Nalaz",
+        "opening_hours": "Mo-Fr 07:30-16:30;Sa 08:00-12:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3913084,
+          43.8506706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1228330730",
+      "properties": {
+        "@id": "way/1228330730",
+        "addr:city": "Sarajevo",
+        "addr:postcode": "71000",
+        "addr:street": "Koševska",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "ophthalmology",
+        "name": "Očna Klinika",
+        "operator": "Univerzitetska Klinika Sarajevo",
+        "operator:type": "public/government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4151773,
+          43.866256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1243189307",
+      "properties": {
+        "@id": "node/1243189307",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "131",
+        "addr:postcode": "71000",
+        "addr:street": "Grbavička",
+        "amenity": "clinic",
+        "contact:phone": "+387 33 721920",
+        "emergency": "no",
+        "fixme": "fix location within building",
+        "healthcare": "clinic",
+        "name": "Područna ambulanta Grbavica I",
+        "operator": "Dom zdravlja Novo Sarajevo",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3985341,
+          43.850054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1300572963",
+      "properties": {
+        "@id": "node/1300572963",
+        "amenity": "fire_station",
+        "name": "PVB-Alpasino polje"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.345942,
+          43.8422254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1300613246",
+      "properties": {
+        "@id": "node/1300613246",
+        "addr:city": "Sarajevo",
+        "addr:street": "Džemala Bijedića",
+        "amenity": "fire_station",
+        "name": "Vatrogasno Društvo Alipašin Most"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3526893,
+          43.8492092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1323470514",
+      "properties": {
+        "@id": "node/1323470514",
+        "addr:housenumber": "52",
+        "addr:street": "Zmaja od Bosne",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "NoMasVello Zmaja od Bosne"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3883023,
+          43.8538368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1355898203",
+      "properties": {
+        "@id": "way/1355898203",
+        "addr:city": "Sarajevo",
+        "addr:postcode": "71000",
+        "addr:street": "Antuna Hangija",
+        "amenity": "police",
+        "building": "yes",
+        "opening_hours": "24/7",
+        "operator": "MUP KS",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4066081,
+          43.8667384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1389451468",
+      "properties": {
+        "@id": "way/1389451468",
+        "amenity": "police",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.339345,
+          43.8442749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1400053926",
+      "properties": {
+        "@id": "node/1400053926",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "106",
+        "addr:postcode": "71000",
+        "addr:street": "Džemala Bijedića",
+        "amenity": "fire_station",
+        "fax": "+387 33 678478",
+        "name": "Vatrogasno društvo Novo Sarajevo 1934",
+        "phone": "+387 33 678478"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3672665,
+          43.8510953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1447149908",
+      "properties": {
+        "@id": "node/1447149908",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Ambulanta \"Buća Potok\""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3659809,
+          43.8553113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456072158",
+      "properties": {
+        "@id": "way/1456072158",
+        "access": "private",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "22",
+        "addr:postcode": "71000",
+        "addr:street": "Prvomajska",
+        "amenity": "police",
+        "description": "Police station grounds including parking and vehicle inspection area for registration.",
+        "name": "Policijska uprava Novi Grad",
+        "name:en": "Police department Novi Grad",
+        "note": "Complex includes the Sector for Civil Status (CIPS/ID/Vehicle Registration).",
+        "opening_hours": "24/7",
+        "operator": "Ministarstvo unutrašnjih poslova Kantona Sarajevo",
+        "operator:short": "MUP KS",
+        "source": "mup.ks.gov.ba;<Source_Description>",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3547913,
+          43.8441016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1468588079",
+      "properties": {
+        "@id": "way/1468588079",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "173",
+        "addr:postcode": "71000",
+        "addr:street": "Nahorevska",
+        "amenity": "hospital",
+        "email": "zalcnarc@bih.net.ba",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "psychiatry",
+        "name": "JU Zavod za bolesti ovisnosti Kantona Sarajevo",
+        "name:en": "Instutute for Addiction Disorders of Canton Sarajevo",
+        "operator": "Canton Sarajevo",
+        "operator:type": "public",
+        "phone": "+387(0)33 257-750",
+        "website": "https://www.zalcnarc.net/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4161007,
+          43.8882563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1488548657",
+      "properties": {
+        "@id": "node/1488548657",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Ambulanta Sedrenik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4330591,
+          43.8731692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1490307430",
+      "properties": {
+        "@id": "node/1490307430",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Ambulanta \"Medrese\""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4326389,
+          43.8660602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1682450651",
+      "properties": {
+        "@id": "node/1682450651",
+        "amenity": "clinic",
+        "contact:email": "info@mehmedbasic.ba",
+        "contact:fax": "+387 33 811159",
+        "contact:phone": "+387 33 811155",
+        "contact:website": "https://mehmedbasic.ba",
+        "healthcare": "clinic",
+        "healthcare:speciality": "gynaecology",
+        "name": "Zavod za ginekologiju, perinatologiju i neplodnost “Mehmedbašić”"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4007214,
+          43.8531312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1794364539",
+      "properties": {
+        "@id": "node/1794364539",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Ambulanta \"Šip\""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3940909,
+          43.8807811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2006950910",
+      "properties": {
+        "@id": "node/2006950910",
+        "emergency": "ambulance_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4178662,
+          43.85486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2092454824",
+      "properties": {
+        "@id": "node/2092454824",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "bb",
+        "addr:postcode": "71000",
+        "addr:street": "Muhameda ef. Pandže",
+        "amenity": "clinic",
+        "contact:phone": "+387 33 814566",
+        "emergency": "no",
+        "healthcare": "clinic",
+        "name": "Područna ambulanta Velešići I",
+        "operator": "Dom zdravlja Novo Sarajevo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3996885,
+          43.8700601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2201759614",
+      "properties": {
+        "@id": "node/2201759614",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "1",
+        "addr:postcode": "71000",
+        "addr:street": "Rudolfa Rude Tomića",
+        "amenity": "clinic",
+        "contact:phone": "+387 33 455447",
+        "emergency": "no",
+        "healthcare": "clinic",
+        "name": "Područna ambulanta Aerodromsko naselje"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3384295,
+          43.8297415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2887102500",
+      "properties": {
+        "@id": "node/2887102500",
+        "amenity": "doctors",
+        "name": "Ambulanta"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3456203,
+          43.8411786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2891159599",
+      "properties": {
+        "@id": "node/2891159599",
+        "addr:housenumber": "52",
+        "addr:street": "Grbavička",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Dr. Mačkić"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3955214,
+          43.8498266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3139874385",
+      "properties": {
+        "@id": "node/3139874385",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "2a",
+        "addr:street": "Trg heroja",
+        "amenity": "clinic",
+        "contact:phone": "+387 33 661134",
+        "healthcare": "clinic",
+        "name": "Područna ambulanta Trg heroja",
+        "operator": "Dom zdravlja Novo Sarajevo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3847777,
+          43.8492066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3930044776",
+      "properties": {
+        "@id": "node/3930044776",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "6",
+        "addr:postcode": "71000",
+        "addr:street": "Braće Begić",
+        "amenity": "clinic",
+        "contact:phone": "+387 33 566890",
+        "emergency": "no",
+        "healthcare": "clinic",
+        "name": "Područna ambulanta Koševsko Brdo",
+        "operator": "Dom zdravlja Centar",
+        "source": "http://www.judzks.ba"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4061057,
+          43.8696259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4297863580",
+      "properties": {
+        "@id": "node/4297863580",
+        "amenity": "police"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.383147,
+          43.85301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4768729521",
+      "properties": {
+        "@id": "node/4768729521",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "12",
+        "addr:postcode": "71000",
+        "addr:street": "Hamdije Kapidžića",
+        "amenity": "clinic",
+        "contact:phone": "+387 33 460978",
+        "healthcare": "clinic",
+        "name": "Područna ambulanta Dobrinja II",
+        "operator": "Dom zdravlja Novi Grad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3518793,
+          43.8265836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4832868728",
+      "properties": {
+        "@id": "node/4832868728",
+        "amenity": "doctors",
+        "healthcare": "doctor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4514974,
+          43.8688619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5064012121",
+      "properties": {
+        "@id": "node/5064012121",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "7",
+        "addr:postcode": "71000",
+        "addr:street": "Zmaja od Bosne",
+        "amenity": "clinic",
+        "contact:website": "http://klinikatawil.com",
+        "email": "tawil@bih.net.ba",
+        "healthcare": "clinic",
+        "internet_access": "wlan",
+        "name": "Poliklinika Al-Tawil",
+        "name:hr": "Poliklinika Al-Tawil",
+        "opening_hours": "Mo-Sa 09:00-17:00",
+        "phone": "+387 33 203656"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3998524,
+          43.8551509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5105542697",
+      "properties": {
+        "@id": "node/5105542697",
+        "amenity": "doctors",
+        "contact:email": "dr.vernes.begovic@gmail.com",
+        "contact:phone": "+387 33 650333",
+        "healthcare": "doctor",
+        "healthcare:speciality": "gynaecology",
+        "name": "Ginekološka ordinacija Prim.Dr. Vernes Begović"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3713149,
+          43.8528243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5183834929",
+      "properties": {
+        "@id": "node/5183834929",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "10",
+        "addr:street": "Kolodvorska",
+        "amenity": "clinic",
+        "contact:website": "http://www.zzzr.ba",
+        "healthcare": "clinic",
+        "name": "Zavod za zdravstvenu zaštitu radnika u saobraćaju Sarajevo",
+        "opening_hours": "Mo-Tu,Th-Fr 07:30-15:30;We 07:30-18:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3901748,
+          43.8550505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5303020802",
+      "properties": {
+        "@id": "node/5303020802",
+        "amenity": "clinic",
+        "contact:phone": "+387 33 233155",
+        "healthcare": "clinic",
+        "name": "Centar za fizikalnu rehabilitaciju",
+        "opening_hours": "07:30-14:30 \"prva smjena\"; 13:00-20:00 \"druga smjena\"",
+        "operator": "Dom zdravlja Stari Grad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4283973,
+          43.8620864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5343581696",
+      "properties": {
+        "@id": "node/5343581696",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "2",
+        "addr:postcode": "71000",
+        "addr:street": "Alekse Šantića",
+        "amenity": "doctors",
+        "contact:email": "info@dermaestetika.ba",
+        "contact:phone": "+387 33 215820",
+        "contact:website": "http://www.dermaestetika.ba",
+        "healthcare": "doctor",
+        "healthcare:speciality": "dermatology",
+        "name": "Derma Estetika"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4135741,
+          43.8619056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5390833587",
+      "properties": {
+        "@id": "node/5390833587",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "2",
+        "addr:postcode": "71000",
+        "addr:street": "Bulevar Meše Selimovića",
+        "amenity": "clinic",
+        "check_date:opening_hours": "2025-11-14",
+        "contact:phone": "+387 33 712446",
+        "contact:website": "http://medicinarada.com.ba",
+        "healthcare": "clinic",
+        "name": "Zavod za medicinu rada Kantona Sarajevo",
+        "opening_hours": "Mo-Fr 07:30-15:30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3647069,
+          43.84927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5396282635",
+      "properties": {
+        "@id": "node/5396282635",
+        "addr:city": "Sarajevo",
+        "addr:country": "BA",
+        "addr:housenumber": "13",
+        "addr:postcode": "71000",
+        "addr:street": "Mehmed-paše Sokolovića",
+        "amenity": "clinic",
+        "contact:phone": "+387 33 261275",
+        "fixme": "fix position, map individual buildings",
+        "healthcare": "clinic",
+        "name": "Područna ambulanta Mejtaš",
+        "opening_hours": "Mo-Fr 08:00-16:00",
+        "operator": "Dom zdravlja Centar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4237745,
+          43.8612364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5738278332",
+      "properties": {
+        "@id": "node/5738278332",
+        "amenity": "clinic",
+        "contact:email": "bih@demencija.org",
+        "contact:phone": "+387 33 228351",
+        "contact:website": "http://demencija.org",
+        "healthcare": "clinic",
+        "name": "Centar za demenciju",
+        "operator": "Udruženje AiR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4132911,
+          43.8525176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6033101193",
+      "properties": {
+        "@id": "node/6033101193",
+        "addr:housenumber": "8",
+        "addr:postcode": "71000",
+        "addr:street": "Omladinskih radnih brigada",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Poliklinika Dr.Enes Odobašić",
+        "name:en": "Medical Clinic Dr.Enes Odobašić",
+        "opening_hours": "Mo-Fr 08:00-16:00",
+        "phone": "+387 33 766630",
+        "website": "https://www.drodobasic.ba/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3485831,
+          43.8284714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6173410970",
+      "properties": {
+        "@id": "node/6173410970",
+        "amenity": "fire_station",
+        "operator": "Dobrovoljno vatrogasno društvo Bjelave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4188098,
+          43.8638298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6385846728",
+      "properties": {
+        "@id": "node/6385846728",
+        "addr:housenumber": "6",
+        "addr:street": "Edhema Mulabdića",
+        "amenity": "doctors",
+        "contact:email": "ordinacijadr.kapetanovic@gmail.com",
+        "contact:phone": "+387 61755233",
+        "contact:website": "http://dr-kapetanovic.simplesite.com",
+        "healthcare": "doctor",
+        "healthcare:speciality": "surgery",
+        "name": "Ordinacija dr. Kapetanović",
+        "opening_hours": "Mo-Fr 16:30-19:00;Sa,Su,PH off"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4263943,
+          43.8606572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6483511006",
+      "properties": {
+        "@id": "node/6483511006",
+        "amenity": "police",
+        "phone": "+387 33 20 58 91"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4165454,
+          43.8609389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6684760907",
+      "properties": {
+        "@id": "node/6684760907",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "24a",
+        "addr:postcode": "71000",
+        "addr:street": "Tešanjska",
+        "amenity": "clinic",
+        "contact:mobile": "+387 65 730 730",
+        "email": "info@bonadeaivf.com",
+        "healthcare": "clinic",
+        "healthcare:speciality": "fertility",
+        "level": "4",
+        "name": "Bona Dea IVF Klinika",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "operator": "Dr. Ali Mesut",
+        "operator:type": "private",
+        "phone": "+387 873 600"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4021422,
+          43.8612321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8977959139",
+      "properties": {
+        "@id": "node/8977959139",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Praxis Dr. Pecar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4258369,
+          43.8576502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8984033819",
+      "properties": {
+        "@id": "node/8984033819",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "gynaecology",
+        "name": "Dr. Asćeric"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4108208,
+          43.8578491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8984033823",
+      "properties": {
+        "@id": "node/8984033823",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "orthopaedics",
+        "name": "Ortocentar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4085504,
+          43.8579486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8984033827",
+      "properties": {
+        "@id": "node/8984033827",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "12",
+        "addr:street": "Kranjčevićeva",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "healthcare:speciality": "cardiology",
+        "name": "Kardiocentar Sarajevo",
+        "phone": "+387 62 408 444",
+        "website": "https://kardiocentar.ba/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.409563,
+          43.857994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8984136021",
+      "properties": {
+        "@id": "node/8984136021",
+        "addr:housenumber": "45",
+        "addr:street": "Branilaca Sarajeva",
+        "amenity": "clinic",
+        "healthcare": "laboratory",
+        "name": "Ajanović Muhamed priv.stan i ordinacija Sanaris"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4228347,
+          43.8578067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10285799112",
+      "properties": {
+        "@id": "node/10285799112",
+        "addr:street": "Dejzina Bikića",
+        "amenity": "clinic",
+        "name": "Porodična ambulanta Šip"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3960102,
+          43.8807493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10597144705",
+      "properties": {
+        "@id": "node/10597144705",
+        "addr:housenumber": "2",
+        "addr:street": "Ćemaluša",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Porodična ambulanta Ćemaluša"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4225968,
+          43.857942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10597169005",
+      "properties": {
+        "@id": "node/10597169005",
+        "addr:housenumber": "78",
+        "addr:street": "Panjina kula",
+        "amenity": "clinic",
+        "name": "Porodična ambulanta Hrastovi \\ Mrkovići"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4229508,
+          43.8746632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10597492805",
+      "properties": {
+        "@id": "node/10597492805",
+        "addr:housenumber": "4",
+        "addr:street": "Bakarevića",
+        "amenity": "clinic",
+        "name": "Porodična ambulanta Bistrik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4304038,
+          43.8548974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10600907405",
+      "properties": {
+        "@id": "node/10600907405",
+        "addr:housenumber": "41",
+        "addr:street": "Čekaluša",
+        "amenity": "clinic",
+        "name": "Porodična ambulanta \"Čekaluša\""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4163507,
+          43.8627702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10601157108",
+      "properties": {
+        "@id": "node/10601157108",
+        "addr:housenumber": "6",
+        "addr:street": "Adila Grebe",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Priv. Ordinacija Sarajlić"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4186539,
+          43.8542351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10601173005",
+      "properties": {
+        "@id": "node/10601173005",
+        "amenity": "clinic",
+        "name": "Porodična ambulanta Cicin Han"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4180098,
+          43.8497624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10601173006",
+      "properties": {
+        "@id": "node/10601173006",
+        "addr:street": "Urijan Dedina",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Porodična ambulanta Urijan Dedina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4109371,
+          43.8504016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10601191405",
+      "properties": {
+        "@id": "node/10601191405",
+        "addr:street": "Evlije Čelebije",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Porodična Ambulanta Kovači"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4345094,
+          43.8626535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10601490706",
+      "properties": {
+        "@id": "node/10601490706",
+        "addr:housenumber": "97",
+        "addr:street": "Safvet-bega Bašagića",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Porodična ambulanta Safvet-beg Bašagić"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4327611,
+          43.8659326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10601694105",
+      "properties": {
+        "@id": "node/10601694105",
+        "addr:street": "Logavina",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Porodična ambulanta Logavina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4283231,
+          43.8620826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10601741406",
+      "properties": {
+        "@id": "node/10601741406",
+        "addr:street": "Obala Isa-bega Isakovića",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Ambulanta i Centar mentalno i očno zdravlje"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.431955,
+          43.8580321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10635230306",
+      "properties": {
+        "@id": "node/10635230306",
+        "addr:street": "Himze Polovine",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Ambulanta Breka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4188968,
+          43.8718771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10635259105",
+      "properties": {
+        "@id": "node/10635259105",
+        "addr:street": "Bardakčije",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Ambulanta Podhrastovi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4242607,
+          43.8684396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10635280905",
+      "properties": {
+        "@id": "node/10635280905",
+        "amenity": "clinic",
+        "name": "Ambulanta Koševo 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4130247,
+          43.8731114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10674476605",
+      "properties": {
+        "@id": "node/10674476605",
+        "addr:housenumber": "13",
+        "addr:street": "Bakije sokak",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Ambulanta Vratnik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4377807,
+          43.8641173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11716238591",
+      "properties": {
+        "@id": "node/11716238591",
+        "amenity": "police",
+        "name": "Buduce sjediste MUP-a KS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3914361,
+          43.8552579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12536190864",
+      "properties": {
+        "@id": "node/12536190864",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "3",
+        "addr:postcode": "71000",
+        "addr:street": "Hakije Kulenovića",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "orthopaedics",
+        "name": "Ortopedska ordinacija\"Dr. Muharemovic\"",
+        "opening_hours": "Mo-Fr 09:00-20:00",
+        "operator": "http://www.ortopedijamuharemovic.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4076025,
+          43.863709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12771456772",
+      "properties": {
+        "@id": "node/12771456772",
+        "addr:city": "Sarajevo",
+        "addr:postcode": "71000",
+        "addr:street": "Dobrinjske bolnice",
+        "amenity": "police",
+        "name": "Policijska stanica Dobrinja"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3461782,
+          43.8300312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12800731427",
+      "properties": {
+        "@id": "node/12800731427",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "15",
+        "addr:postcode": "71000",
+        "addr:street": "Vladimira Valtera Perića",
+        "amenity": "police",
+        "fax": "033 213 586",
+        "name": "Sudska policija FBiH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4123591,
+          43.8565195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12964341655",
+      "properties": {
+        "@id": "node/12964341655",
+        "amenity": "police",
+        "name": "Specijalna policijska jedinica FUP"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.365588,
+          43.8455553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13248759977",
+      "properties": {
+        "@id": "node/13248759977",
+        "emergency": "ambulance_station",
+        "name": "Zavod za hitnu medicinsku pomoć Kantona Sarajevo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.416779,
+          43.8575027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13469215064",
+      "properties": {
+        "@id": "node/13469215064",
+        "addr:city": "Sarajevo",
+        "addr:housenumber": "173",
+        "addr:postcode": "71000",
+        "addr:street": "Nahorevska",
+        "amenity": "clinic",
+        "email": "zalcnarc@bih.net.ba",
+        "healthcare": "clinic",
+        "healthcare:speciality": "psychiatry",
+        "name": "Ambulanta Zavoda za bolesti ovisnosti",
+        "name:en": "Ambulance for OST Metadon & Buprenorphine / Suboxone",
+        "operator": "JU Zavod za bolesti ovisnosti Kantona Sarajevo",
+        "operator:en": "Instutute for Addiction Disorders of Canton Sarajevo",
+        "operator:type": "public",
+        "phone": "+387 33 257 772",
+        "website": "https://www.zalcnarc.net/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4159513,
+          43.8880103
+        ]
+      }
+    }
+  ]
+}
